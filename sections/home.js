@@ -29,10 +29,6 @@ const LINES = [
       tone: !winter && empty ? 'amber' : '',
       text: (winter ? `${empty} of ${levels.length} reservoirs are under 10% full` : 'Levels and flow, read hourly') + (quiet ? `. ${plural(quiet, 'sensor')} not reporting` : '') };
   } },
-  { icon: 'network', opens: 'network', what: 'Gate valves', async read() {
-    const by = await keep('gateValves', () => countBy('gateValves', 'Exercised'), 30);
-    return { title: `${num(by.find(x => x.Exercised == 'Yes')?.n || 0)} of ${num(sum(by))} gate valves exercised`, text: 'From the gate valve layer' };
-  } },
   { icon: 'leaks', opens: 'leaks', what: 'Leaks', async read() {
     const pipes = await keep('leakPipes', () => rows('leakPipes', { where: 'RepairsLast3Yr>=3', outFields: 'OBJECTID' }), 30);
     return { title: plural(pipes.length, 'pipe') + ' with 3 or more repairs', text: 'In the last three years' };

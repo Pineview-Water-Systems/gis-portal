@@ -10,7 +10,6 @@ export const LAYERS = {
   outageParcels: 'Outage_Affected_Parcels/FeatureServer/0',
   meters: 'Meters_Portal_View/FeatureServer/0',
   telemetry: 'Telemetry_Live_View/FeatureServer/0',
-  gateValves: 'Irrigation/FeatureServer/7',
   leakPipes: 'Leak_History_Portal_View/FeatureServer/1',
   weberParcels: 'Weber_County_Parcels_2022/FeatureServer/0',
   boxElderParcels: 'Box_Elder_Parcels_2022/FeatureServer/0',
