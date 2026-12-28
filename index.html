@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Pineview GIS</title>
+<link rel="icon" href="mark.png">
+<link rel="preconnect" href="https://services5.arcgis.com" crossorigin>
+<link rel="stylesheet" href="portal.css">
+<script type="module" src="https://js.arcgis.com/5.0/"></script>
+<script type="module" src="js/app.js"></script>
+</head>
+<body>
+<header>
+  <a class="brand" href="#/home"><img src="mark.png" alt="" width="28" height="28"><b>Pineview <span>GIS</span></b></a>
+  <nav id="nav" aria-label="Sections"></nav>
+  <form id="find" role="search">
+    <input id="q" aria-label="Address or parcel number" placeholder="Address or parcel number" autocomplete="off">
+    <button>Find</button>
+  </form>
+  <a class="sr" id="sr" target="_blank" rel="noopener">Create Service Request</a>
+</header>
+<aside id="panel"></aside>
+<main id="map" aria-label="Map"><div id="note"></div></main>
+</body>
+</html>
